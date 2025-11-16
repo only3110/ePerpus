@@ -1,0 +1,258 @@
+/* ===========================
+   Global Style
+=========================== */
+body {
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+    background: #eef1f6;
+    color: #222;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Smooth animations */
+* {
+    transition: 0.2s ease;
+}
+
+/* Layout wrapper */
+.container {
+    max-width: 1080px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+
+/* ===========================
+   Header & Search
+=========================== */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+nav .search {
+    display: flex;
+    align-items: center;
+}
+
+nav .search input {
+    padding: 10px 14px;
+    width: 300px;
+    border: 1px solid #dcdcdc;
+    border-radius: 10px;
+    font-size: 14px;
+    background: #fafafa;
+}
+
+nav .search input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    background: #ffffff;
+    box-shadow: 0 0 0 2px rgba(59,130,246,0.2);
+}
+
+nav .search button {
+    padding: 10px 16px;
+    margin-left: 10px;
+    background: #3b82f6;
+    border: 0;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+nav .search button:hover {
+    background: #2563eb;
+}
+
+
+/* ===========================
+   Book Grid
+=========================== */
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.book-card {
+    background: #fff;
+    padding: 18px;
+    border-radius: 16px;
+    text-align: center;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+}
+
+.book-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.book-card img {
+    width: 135px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.no-cover {
+    width: 135px;
+    height: 190px;
+    background: #f3f4f6;
+    color: #9ca3af;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px dashed #d1d5db;
+    margin: 0 auto 10px;
+}
+
+
+/* ===========================
+   Alerts
+=========================== */
+.alert {
+    background: #fff7d6;
+    border-left: 4px solid #fbbf24;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+
+/* ===========================
+   Table
+=========================== */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    font-size: 15px;
+}
+
+.table th, .table td {
+    border: 1px solid #e5e7eb;
+    padding: 10px;
+}
+
+.table th {
+    background: #f3f4f6;
+    font-weight: 600;
+}
+
+
+/* ===========================
+   Buttons
+=========================== */
+button, .btn {
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 10px;
+    background: #3b82f6;
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover, .btn:hover {
+    background: #2563eb;
+}
+
+button[disabled] {
+    background: #aeb5c3;
+    cursor: not-allowed;
+}
+
+/* ===========================
+   Delete
+=========================== */
+.btn-delete {
+    padding: 10px 16px !important;
+    border: 0 !important;
+    border-radius: 10px !important;
+    background: #ef4444 !important; /* merah */
+    color: #fff !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    text-decoration: none !important;
+    display: inline-block !important;
+}
+
+.btn-delete:hover {
+    background: #dc2626 !important; /* merah lebih gelap saat hover */
+}
+
+
+/* ===========================
+   Book Detail Page
+=========================== */
+.book-detail-wrapper {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.detail-cover img {
+    width: 240px;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+
+/* ===========================
+   Forms
+=========================== */
+form label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: 500;
+}
+
+form input, form select {
+    padding: 10px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    width: 30%;
+    background: #fafafa;
+}
+
+form input:focus {
+    background: #fff;
+    border-color: #2563eb;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(37,99,235,0.2);
+}
+
+
+/* ===========================
+   Links
+=========================== */
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
