@@ -30,7 +30,7 @@ $user = current_user();
         <div class="links">
           <?php if($user): ?>
             Halo, <?=htmlspecialchars($user['name'])?> |
-            <a href="my_loans.php">Pinjaman Saya</a> |
+            <a href="/my_loans.php">Pinjaman Saya</a> |
             <?php if(is_admin()): ?><a href="/admin/index.php">Admin</a> |<?php endif; ?>
             <a href="/logout.php">Logout</a>
           <?php else: ?>
